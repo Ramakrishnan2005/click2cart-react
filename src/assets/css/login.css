@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+    height: 100vh;
+    
+}
+h1, p{
+    color: black;
+}
+/* Background */
+
+.signup-container {
+    color: black;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Overlay */
+
+.overlay {
+color: black;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Signup Card */
+
+.signup-card {
+color: black;
+    width: 420px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    backdrop-filter: blur(12px);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    position: relative;
+
+    z-index: 1;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+    color: white;
+}
+
+/* Social Buttons */
+
+.social-btn {
+color: black;
+    width: 100%;
+
+    border: none;
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    border-radius: 10px;
+
+    background: white;
+
+    color: #222;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.social-btn i {
+
+    margin-right: 10px;
+}
+
+.social-btn:hover {
+
+    transform: translateY(-2px);
+
+    background: #f1f1f1;
+}
+
+/* Divider */
+
+.divider {
+
+    text-align: center;
+color: black;
+    margin: 25px 0;
+
+    position: relative;
+}
+
+.divider::before {
+
+    content: "";
+
+    position: absolute;
+color: black;
+    width: 40%;
+    height: 1px;
+
+    background: white;
+
+    left: 0;
+    top: 50%;
+}
+
+.divider::after {
+
+    content: "";
+color: black;
+    position: absolute;
+
+    width: 40%;
+    height: 1px;
+
+    background: white;
+
+    right: 0;
+    top: 50%;
+}
+
+/* Input */
+
+.custom-input {
+color: black;
+    height: 50px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    margin-bottom: 20px;
+}
+
+/* Signup Button */
+
+.signup-btn {
+
+    width: 100%;
+color: black;
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #2962ff;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+color: black;
+    background: #0039cb;
+}
+
+/* Footer */
+
+.footer-text {
+
+    margin-top: 20px;
+
+    text-align: center;
+color: black;
+    font-size: 13px;
+}
+
+.footer-text a {
+color: black;
+    
+}
+
+/* Responsive */
+
+@media(max-width:500px) {
+
+    .signup-card {
+
+        width: 90%;
+        padding: 30px;
+    }
+}
